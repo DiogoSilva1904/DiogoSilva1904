@@ -17,14 +17,14 @@
 
 ### 📊 **GitHub Stats**
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DiogoSilva1904&show_icons=true&theme=radical" height="200">
+  <img src="https://github-readme-stats.sigma-five.vercel.app/api?username=DiogoSilva1904&show_icons=true&theme=radical" height="200">
 </p>
 
 ---
 
 ### 🚀 **Most Used Languages**
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiogoSilva1904&layout=compact&theme=radical" height="200">
+  <img src="https://github-readme-stats.sigma-five.vercel.app/api/top-langs/?username=DiogoSilva1904&layout=compact&theme=radical" height="200">
 </p>
 
 ---
