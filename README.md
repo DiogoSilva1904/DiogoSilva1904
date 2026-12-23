@@ -30,16 +30,48 @@
 
 ---
 
-### 🚀 Featured Projects
+<h3 align="center">🚀 Featured Projects</h3>
 
-#### AIDetx2 – AI-Generated Text Detection
-Research project developed as part of my Master's Dissertation,
-focused on detecting and attributing AI-generated text.
-
-- Presented at RECPAD 2026.
-- Final dissertation grade: 19/20.
-- [GitHub Repository](YOUR_REPOSITORY_URL)
-- [Live Demo](https://aidetx2.github.io/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">AIDetx2</h3>
+      <p align="center">
+        <b>AI-Generated Text Detection</b>
+      </p>
+      <p>
+        Master's dissertation research project focused on
+        detecting and attributing AI-generated text.
+      </p>
+      <p align="center">
+        Python · BERT · Machine Learning · React · TypeScript
+      </p>
+      <p align="center">
+        <a href="https://aidetx2.github.io/">Live Demo</a> |
+        <a href="https://github.com/AIDetx2/AIDetx2-Dataset">Repository</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">UA Smart Signage</h3>
+      <p align="center">
+        <b>Digital Signage System</b>
+      </p>
+      <p>
+        Open-source digital signage platform developed
+        for DETI, University of Aveiro, supporting remote
+        content management and multiple displays.
+      </p>
+      <p align="center">
+        Java · Spring Boot · PostgreSQL · MQTT · Docker
+      </p>
+      <p align="center">
+        <i>Source code is not publicly available.</i>
+      </p>
+    </td>
+  </tr>
+</table>
+  
+---
 
 ### 📊 GitHub Stats
 <p align="center">
