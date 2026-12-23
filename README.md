@@ -23,6 +23,24 @@
 
 ---
 
+### ⚡ **Technologies & Tools**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,typescript,kotlin,flutter,angular,spring,postgresql,mysql,redis,mongodb,cassandra,docker,git,github,maven,linux,aws,rabbitmq,selenium,fastapi,flask" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+#### AIDetx2 – AI-Generated Text Detection
+Research project developed as part of my Master's Dissertation,
+focused on detecting and attributing AI-generated text.
+
+- Presented at RECPAD 2026.
+- Final dissertation grade: 19/20.
+- [GitHub Repository](YOUR_REPOSITORY_URL)
+- [Live Demo](https://aidetx2.github.io/)
+
 ### 📊 GitHub Stats
 <p align="center">
   <img
@@ -40,13 +58,6 @@
     height="200"
   />
 </p>
----
-
-### ⚡ **Technologies & Tools**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,typescript,kotlin,flutter,angular,spring,postgresql,mysql,redis,mongodb,cassandra,docker,git,github,maven,linux,aws,rabbitmq,selenium,fastapi,flask" />
-</p>
-
 
 ---
 
