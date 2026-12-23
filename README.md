@@ -37,6 +37,9 @@
     <td width="50%" valign="top">
       <div align="center">
         <h3>AIDetx2</h3>
+        <p align="center">
+          <strong>Master's Dissertation · 19/20</strong>
+        </p>
         <img src="YOUR_AIDETX2_SCREENSHOT_URL" width="100%" alt="AIDetx2"/>
         <p><strong>AI-Generated Text Detection</strong></p>
         <p>
@@ -55,6 +58,9 @@
     <td width="50%" valign="top">
       <div align="center">
         <h3>UA Smart Signage</h3>
+        <p align="center">
+          <strong>Bachelor's Final Project · 18/20</strong>
+        </p>
         <img src="YOUR_SMART_SIGNAGE_SCREENSHOT_URL" width="100%" alt="UA Smart Signage"/>
         <p><strong>Digital Signage System</strong></p>
         <p>
