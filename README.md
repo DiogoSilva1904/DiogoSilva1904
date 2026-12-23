@@ -4,14 +4,28 @@
 </h1>
 
 <p align="center">
-  🇵🇹 From Portugal | 🎂 23 years old
+  🇵🇹 From Portugal | Software Engineer
 </p>
 
-<!--<p align="center">
-  <a href="https://github.com/DiogoSilva1904">
-    <img src="https://readme-typing-svg.herokuapp.com?size=24&color=00C9FF&center=true&vCenter=true&width=500&lines=Software+Developer;Full+Stack+Engineer;Backend+Specialist;Tech+Enthusiast" alt="Typing SVG">
+<p align="center">
+  <a href="https://DiogoSilva1904.github.io/">
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-00C9FF?style=for-the-badge&logoColor=white" alt="Portfolio">
   </a>
-</p>-->
+</p>
+
+---
+
+### 🌐 My Portfolio
+
+<p align="center">
+  <a href="https://DiogoSilva1904.github.io/">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-Visit_Website-blue?style=for-the-badge" alt="Visit Portfolio">
+  </a>
+</p>
+
+<p align="center">
+  Explore my portfolio to learn more about my background, technical skills, projects, and research.
+</p>
 
 ---
 
