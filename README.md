@@ -51,7 +51,7 @@
           <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
           <img src="https://img.shields.io/badge/BERT-Model-orange?style=flat"/>
         </p>
-        <a href="https://github.com/AIDetx2/AIDetx2-Dataset">Repository</a> ·
+        <a href="https://github.com/AIDetx2/">Repository</a> ·
         <a href="https://aidetx2.github.io/">Live Demo</a>
       </div>
     </td>
