@@ -7,12 +7,6 @@
   🇵🇹 From Portugal | Software Engineer
 </p>
 
-<p align="center">
-  <a href="https://DiogoSilva1904.github.io/">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-00C9FF?style=for-the-badge&logoColor=white" alt="Portfolio">
-  </a>
-</p>
-
 ---
 
 ### 🌐 My Portfolio
